@@ -1,0 +1,65 @@
+{
+  "name": "Itereo",
+  "logo": "/images/logo.svg",
+  "icon": "/images/logo-icon.svg",
+  "fontFamily": "'Poppins', ui-sans-serif, system-ui, sans-serif",
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap",
+  "colors": {
+    "primary": "#ef0e89",
+    "primary-ultra-light": "#ffe0f2",
+    "primary-light": "#f8b5da",
+    "primary-dark": "#c4096a",
+    "primary-ultra-dark": "#7a0743",
+    "primary-background": "#fdf3f9",
+
+    "secondary": "#ff9213",
+    "secondary-ultra-light": "#ffebc1",
+    "secondary-light": "#ffd58c",
+    "secondary-dark": "#e2870f",
+    "secondary-ultra-dark": "#7a4500",
+
+    "tertiary": "#112230",
+    "tertiary-ultra-light": "#dce4eb",
+    "tertiary-light": "#8295a6",
+    "tertiary-dark": "#1b3a52",
+    "tertiary-ultra-dark": "#0a1620",
+
+    "text-white": "#ffffff",
+    "text-base": "#13181b",
+    "text-grey": "#848484",
+    "text-disabled": "#9c9faf",
+
+    "white": "#ffffff",
+    "neutral-ultra-light": "#f7f7fa",
+    "neutral-light": "#e5e6eb",
+    "neutral-dark": "#d1d3db",
+    "neutral-ultra-dark": "#9c9faf",
+    "black": "#000000",
+
+    "success": "#10b981",
+    "success-ultra-light": "#d1fae5",
+    "success-light": "#6ee7b7",
+    "success-dark": "#0e9f70",
+    "success-ultra-dark": "#007353",
+
+    "warning": "#e9cc0c",
+    "warning-ultra-light": "#fffbe0",
+    "warning-light": "#d5cfa7",
+    "warning-dark": "#8b7905",
+    "warning-ultra-dark": "#504603",
+
+    "info": "#0074db",
+    "info-ultra-light": "#eff3ff",
+    "info-light": "#eff3ff",
+    "info-dark": "#0061e0",
+    "info-ultra-dark": "#00427c",
+
+    "error": "#dc2626",
+    "error-ultra-light": "#fee2e2",
+    "error-light": "#fca5a5",
+    "error-dark": "#b91c1c",
+    "error-ultra-dark": "#7f1d1d",
+
+    "star": "#ddb832"
+  }
+}

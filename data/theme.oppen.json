@@ -1,0 +1,65 @@
+{
+  "name": "Oppen",
+  "logo": "/images/logo-oppen.svg",
+  "icon": "/images/logo-oppen.svg",
+  "fontFamily": "'Open Sans', ui-sans-serif, system-ui, sans-serif",
+  "fontHeading": "'Montserrat', ui-sans-serif, system-ui, sans-serif",
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap",
+  "colors": {
+    "primary": "#0e7490",
+    "primary-ultra-light": "#d5f0f7",
+    "primary-light": "#7ccfe0",
+    "primary-dark": "#0a5568",
+    "primary-ultra-dark": "#063744",
+
+    "secondary": "#f97316",
+    "secondary-ultra-light": "#ffe8d5",
+    "secondary-light": "#fdba8c",
+    "secondary-dark": "#c85a0e",
+    "secondary-ultra-dark": "#7a3608",
+
+    "tertiary": "#0f172a",
+    "tertiary-ultra-light": "#dde3ec",
+    "tertiary-light": "#8592a6",
+    "tertiary-dark": "#1e293b",
+    "tertiary-ultra-dark": "#070d18",
+
+    "text-white": "#ffffff",
+    "text-base": "#0f172a",
+    "text-grey": "#64748b",
+    "text-disabled": "#94a3b8",
+
+    "white": "#ffffff",
+    "neutral-ultra-light": "#f6f8fa",
+    "neutral-light": "#e2e8f0",
+    "neutral-dark": "#cbd5e1",
+    "neutral-ultra-dark": "#94a3b8",
+    "black": "#000000",
+
+    "success": "#10b981",
+    "success-ultra-light": "#d1fae5",
+    "success-light": "#6ee7b7",
+    "success-dark": "#0e9f70",
+    "success-ultra-dark": "#007353",
+
+    "warning": "#eab308",
+    "warning-ultra-light": "#fef9c3",
+    "warning-light": "#fde047",
+    "warning-dark": "#a16207",
+    "warning-ultra-dark": "#5c3a05",
+
+    "info": "#2563eb",
+    "info-ultra-light": "#eff3ff",
+    "info-light": "#93b4fb",
+    "info-dark": "#1d4ed8",
+    "info-ultra-dark": "#0f2f7c",
+
+    "error": "#dc2626",
+    "error-ultra-light": "#fee2e2",
+    "error-light": "#fca5a5",
+    "error-dark": "#b91c1c",
+    "error-ultra-dark": "#7f1d1d",
+
+    "star": "#f59e0b"
+  }
+}

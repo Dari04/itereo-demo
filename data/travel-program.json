@@ -1,0 +1,2818 @@
+{
+  "flow": "onboarding",
+  "booked": false,
+  "brand": {
+    "name": "Itereo",
+    "logo": {
+      "src": "/images/logo.svg",
+      "alt": "Itereo"
+    }
+  },
+  "meta": {
+    "category": "City Breaks",
+    "title": "From Cloud Forest to Coast",
+    "location": "Quito, Ecuador",
+    "hero": {
+      "src": "/images/travel-program/hero.webp",
+      "alt": "Traveler on a swing over the Ecuadorian cloud forest"
+    },
+    "dateRange": "13 Jul → 02 Aug, 2026",
+    "durationDays": 21,
+    "nights": 20,
+    "travelers": "4 guests · DBL rooms",
+    "bookingId": "#1000006568"
+  },
+  "about": {
+    "eyebrow": "ABOUT THIS TRIP",
+    "heading": "Four Worlds, One Journey",
+    "body": "Twenty-one days across the four worlds of Ecuador — and not one of them feels the same. It begins in the misty cloud forest of Mindo, where hummingbirds dart between waterfalls, then drops into the living heart of the Cuyabeno Amazon, with pink dolphins gliding through black-water lagoons at dawn. From there the road climbs into the Andes — the windswept páramo beneath Cotopaxi, the impossibly turquoise Quilotoa crater, the thundering falls of Baños — before descending to the Pacific, where blue-footed boobies nest on Isla de la Plata. Woven through it all, the colonial streets of Quito, Cuenca and Guayaquil tell five centuries of story. One country, every landscape — lived, not just visited.",
+    "bookingConfirmation": [
+      {
+        "icon": "wallet",
+        "label": "Booking #1000006568",
+        "value": "Encounter Latin America"
+      },
+      {
+        "icon": "buildings",
+        "label": "Stay",
+        "value": "12 hotels / lodges"
+      },
+      {
+        "icon": "people",
+        "label": "Private Tour",
+        "value": "Private services across Ecuador"
+      },
+      {
+        "icon": "privacy",
+        "label": "Travel Consultant",
+        "value": "Shirley Heredia · ELA Ecuador"
+      },
+      {
+        "icon": "ticket-discount",
+        "label": "Booking Voucher",
+        "value": "Digital voucher and emergency contact provided"
+      },
+      {
+        "icon": "voice",
+        "label": "Language",
+        "value": "English & Spanish"
+      },
+      {
+        "icon": "disabled",
+        "label": "Accessibility",
+        "value": "Limited mobility — consult provider"
+      },
+      {
+        "icon": "driving",
+        "label": "Transfer",
+        "value": "Private transfers included"
+      },
+      {
+        "icon": "bowl-hot",
+        "label": "Meals",
+        "value": "Most meals included"
+      },
+      {
+        "icon": "pet",
+        "label": "Pet",
+        "value": "Not allowed"
+      }
+    ],
+    "reviews": {
+      "rating": 4.5,
+      "count": 675,
+      "items": [
+        {
+          "author": "Dari",
+          "date": "Apr 28, 2026",
+          "text": "The 21-day program was thoughtfully arranged, yet we felt rushed in Cuyabeno and we wished we could have stayed at least two more nights to truly absorb the magic of the Amazon. The itinerary covers so many incredible spots that it's hard to balance everything, but the wildlife spotting and the eco-lodge experience were absolutely top-notch. If you're looking for a packed, high-energy adventure that shows you the best of Ecuador in three weeks, this is definitely it.",
+          "avatar": {
+            "src": "/images/travel-program/review-dari.webp",
+            "alt": "Dari"
+          }
+        },
+        {
+          "author": "John",
+          "date": "May 18, 2026",
+          "text": "The historical sites were breathtaking, but the queues were long and it was a bit exhausting standing under the sun for so long without a clear heads-up from the local logistics team. However, once we actually got inside, our guide's deep knowledge and passion completely made up for the wait. The architecture and the stories behind every corner were mind-blowing. I highly recommend booking the early morning slots if you want to avoid the crowds.",
+          "avatar": {
+            "src": "/images/travel-program/review-john.webp",
+            "alt": "John"
+          }
+        },
+        {
+          "author": "Sofía Marchetti",
+          "date": "Jun 03, 2026",
+          "text": "Honestly one of the best-organised trips we've ever taken. Every transfer was on time, the drivers were friendly, and our guide in the Amazon spotted wildlife we'd never have seen on our own — pink dolphins at dawn, monkeys, dozens of birds. The lodges ranged from rustic to genuinely luxurious, but all were spotless. Ecuador surprised us at every single turn.",
+          "avatar": {
+            "src": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&h=120&fit=crop&crop=faces&auto=format&q=80",
+            "alt": "Sofía Marchetti"
+          }
+        },
+        {
+          "author": "Marcus Bendtner",
+          "date": "May 30, 2026",
+          "text": "The pacing is intense — twenty-one days really does pack in four different worlds, so don't expect much downtime. That said, the variety is unmatched: cloud forest, Amazon, Andes and coast in a single trip. If you like to keep moving and see as much as possible you'll love it; if you'd rather relax by a pool, add a few buffer days at the end.",
+          "avatar": {
+            "src": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&h=120&fit=crop&crop=faces&auto=format&q=80",
+            "alt": "Marcus Bendtner"
+          }
+        },
+        {
+          "author": "Aiko Tanaka",
+          "date": "Apr 12, 2026",
+          "text": "The food was a highlight I wasn't expecting. From ceviche on the coast to fresh highland trout and Amazonian fruits I'd never heard of, every meal felt local and thoughtful. Our consultant even arranged a vegetarian tasting in Cuenca after I mentioned it in passing. Small touches like that made the whole experience feel genuinely personal.",
+          "avatar": {
+            "src": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&h=120&fit=crop&crop=faces&auto=format&q=80",
+            "alt": "Aiko Tanaka"
+          }
+        },
+        {
+          "author": "Liam O'Connor",
+          "date": "Mar 22, 2026",
+          "text": "Great value for what you get. Private transfers, English-speaking guides, and genuinely remote places without the usual logistical headaches. A couple of the early starts were brutal, but they were always worth it — sunrise over the Quilotoa crater is something I'll never forget. Would book with them again in a heartbeat.",
+          "avatar": {
+            "src": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120&h=120&fit=crop&crop=faces&auto=format&q=80",
+            "alt": "Liam O'Connor"
+          }
+        }
+      ]
+    }
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "date": "13 Jul, 2026",
+      "title": "Arrival in the Cloud Forest",
+      "location": "Mindo",
+      "description": "Welcome to Ecuador! After landing at Quito Mariscal Sucre Airport (UIO), the ELA Ecuador team meets you and drives you straight down into the Mindo cloud forest (~2.5 hrs). The rest of the day is free to settle in and breathe the forest air at Séptimo Paraíso Lodge.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Arriving in Quito (UIO) at 12:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Private transfer to Mindo with ELA Ecuador"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Séptimo Paraíso Lodge check-in from 14:00 — Mindo"
+        }
+      ],
+      "meals": [
+        {
+          "label": "Breakfast",
+          "included": true
+        },
+        {
+          "label": "Lunch",
+          "included": false
+        },
+        {
+          "label": "Dinner",
+          "included": false
+        }
+      ],
+      "note": {
+        "text": "You start low — Mindo sits at just 1,250 m, so no altitude worries tonight. Pack a light rain jacket; the cloud forest is humid year-round.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "transfer",
+          "title": "Quito Airport → Mindo Cloud Forest",
+          "detail": "Pickup Time: 13:00 · Meeting Point: Quito Airport (UIO) · Drop-Off: Séptimo Paraíso Lodge · Remark: ~2.5 hr scenic descent into the cloud forest; driver waiting with a name sign."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "excursion",
+          "title": "Hummingbird garden orientation",
+          "detail": "Meeting Point: Lodge reception · Duration: 2 hrs · Included: Naturalist guide · Remark: First contact with the cloud forest — 20+ hummingbird species."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Séptimo Paraíso Lodge",
+          "detail": "Room Type: 1 Superior Double · 2 Nights · Address: Vía a Mindo Km 14, Pichincha · Meals: Breakfast (Buffet)"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image.webp",
+          "alt": "Mindo — day 1"
+        },
+        {
+          "src": "/images/travel-program/image-24.webp",
+          "alt": "Mindo — day 1"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "14 Jul, 2026",
+      "title": "Canopy & Butterflies in Mindo",
+      "location": "Mindo",
+      "description": "A full day immersed in the Mindo cloud forest — zip across the canopy, meet hundreds of butterflies, and taste bean-to-bar chocolate where the cacao actually grows.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Lodge pick-up at 08:30 hrs"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Mindo canopy zipline (10 lines) at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Mariposario butterfly garden at 11:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Tarabita cable car & Nambillo waterfalls at 14:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Back to Séptimo Paraíso Lodge at 17:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Free time at the lodge at 17:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "El Quetzal · chocolate dinner"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Pickup back to the lodge at 22:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Séptimo Paraíso Lodge — Mindo"
+        }
+      ],
+      "note": {
+        "text": "Mindo afternoons turn rainy — do the zipline early while the skies are still clear.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "excursion",
+          "title": "Mindo canopy zipline (10 lines)",
+          "detail": "Meeting Point: Mindo Canopy base Duration: 3.5 km · 10 lines Included: All gear · guide Remark: Glide above the cloud-forest canopy. Mariposario butterfly garden Meeting Point: Mindo Mariposario Duration: 1.5 hrs Included: Guided visit Remark: 1,200+ butterflies of 25 species."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "accommodation",
+          "title": "Séptimo Paraíso Lodge",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "dinner",
+          "title": "El Quetzal chocolate dinner",
+          "detail": "Eco-lodge set in a 420-ha private cloud-forest reserve."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-20.webp",
+          "alt": "Mindo — day 2"
+        },
+        {
+          "src": "/images/travel-program/image-7.webp",
+          "alt": "Mindo — day 2"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "15 Jul, 2026",
+      "title": "Goodbye Mindo, Hello La Floresta",
+      "location": "Quito",
+      "description": "This morning you leave the cloud forest. ELA Ecuador picks you up at Séptimo Paraíso Lodge and drives back up to Quito (~2.5 hrs), to the leafy, bohemian La Floresta district — your base at Casa Aliso for the city days.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Pickup at Séptimo Paraíso Lodge at 09:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Scenic drive Mindo → Quito at 10:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Casa Aliso · La Floresta check-in at 14:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "La Floresta food & art walk at 16:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Optional dinner in La Floresta at 19:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Back at Casa Aliso for the night at 21:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Zazu · contemporary Ecuadorian"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Pickup back to hotel at 22:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Casa Aliso · La Floresta — Quito"
+        }
+      ],
+      "note": {
+        "text": "You're back at 2,850 m in Quito — take it easy tonight, hydrate and skip alcohol while you re-acclimatise.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "transfer",
+          "title": "Mindo → Quito (La Floresta)",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Morning",
+          "type": "excursion",
+          "title": "La Floresta food & art walk",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "accommodation",
+          "title": "Casa Aliso · La Floresta",
+          "detail": "Boutique guesthouse in Quito's bohemian La Floresta."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-1.webp",
+          "alt": "Quito — day 3"
+        },
+        {
+          "src": "/images/travel-program/image-12.webp",
+          "alt": "Quito — day 3"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "16 Jul, 2026",
+      "title": "Quito Old Town on Foot",
+      "location": "Quito",
+      "description": "Full day discovering Quito. Meet your guide at Casa Aliso, then explore the UNESCO-listed historic centre — Plaza Grande, La Compañía and El Panecillo — before riding the TelefériQo cable car up Pichincha for sweeping views over the city.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Meet & Greet at Casa Aliso at 09:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Quito Historic Center walking tour at 09:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Basílica del Voto Nacional at 10:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "La Compañía de Jesús at 12:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "TelefériQo cable car up Pichincha at 16:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Return to Casa Aliso at 18:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Vista Hermosa · Old Town rooftop"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Pickup back to hotel at 22:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Casa Aliso · La Floresta — Quito"
+        }
+      ],
+      "note": {
+        "text": "Quito sits at 2,850 m and the TelefériQo climbs to 4,000 m — go slow up top and keep a jacket handy.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "excursion",
+          "title": "Quito Historic Center walking tour",
+          "detail": "Meeting Point: Hotel lobby Duration: 4 hrs · walking Included: English-speaking guide Remark: UNESCO Old Town — Plaza Grande, La Compañía and San Francisco. TelefériQo to Pichincha Pickup Time: 14:30 Meeting Point: Hotel lobby Included: Cable-car ticket Remark: Ride to 4,050 m for panoramic Andes views."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "accommodation",
+          "title": "Casa Aliso · La Floresta",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "dinner",
+          "title": "Old Town rooftop dinner",
+          "detail": "Boutique guesthouse in Quito's bohemian La Floresta."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-33.webp",
+          "alt": "Quito — day 4"
+        },
+        {
+          "src": "/images/travel-program/image-3.webp",
+          "alt": "Quito — day 4"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "17 Jul, 2026",
+      "title": "Pre-dawn Dash to the Amazon",
+      "location": "Amazon",
+      "description": "Early start for the Amazon. Fly Quito → Coca, then travel by motorised canoe deep into the Cuyabeno Wildlife Reserve. Watch the banks — monkeys, toucans and pink river dolphins are common on the way to Cuyabeno River Lodge.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Pickup at Casa Aliso for the airport at 06:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Flight Quito → Coca at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Motor-canoe up the river at 11:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Cuyabeno River Lodge check-in at 14:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Sunset wildlife spotting at 17:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Welcome dinner at the lodge at 19:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Lodge dining hut · set dinner"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Guided night walk near the lodge at 20:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Cuyabeno River Lodge — Amazon"
+        }
+      ],
+      "note": {
+        "text": "The Amazon is hot, humid and buggy — pack strong repellent, long sleeves and a poncho for the canoe.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "transfer",
+          "title": "Quito → Coca → Amazon",
+          "detail": "Pickup Time: 04:30 Meeting Point: Hotel lobby Drop-Off: Cuyabeno River Lodge Included: Flight Quito–Coca · motorized canoe Remark: Early flight, then a 2 hr canoe down the Napo River."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "excursion",
+          "title": "Napo River canoe & welcome",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Cuyabeno River Lodge",
+          "detail": "Rainforest lodge deep in the Cuyabeno Wildlife Reserve."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-11.webp",
+          "alt": "Amazon — day 5"
+        },
+        {
+          "src": "/images/travel-program/image-19.webp",
+          "alt": "Amazon — day 5"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "18 Jul, 2026",
+      "title": "Pink Dolphins & Piranha Lagoon",
+      "location": "Cuyabeno",
+      "description": "A full day in the heart of the Cuyabeno reserve. Paddle out to Laguna Grande for wildlife and a sunset swim, try your hand at piranha fishing, and head out after dark on a guided rainforest night walk.",
+      "timeline": [
+        {
+          "icon": "Transfer",
+          "text": "Laguna Grande wildlife canoe at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Pink river dolphin spotting at 11:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Piranha fishing & lagoon swim at 14:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Rainforest night walk at 19:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Dinner back at the lodge at 19:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Lodge canopy deck · dinner"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Optional caiman search by canoe at 20:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Cuyabeno River Lodge — Amazon"
+        }
+      ],
+      "note": {
+        "text": "On night walks stay with your guide and use the buddy system — the rainforest is pitch-black after sunset.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "excursion",
+          "title": "Laguna Grande wildlife canoe",
+          "detail": "Pickup Time: 06:00 Meeting Point: Lodge dock Duration: 3 hrs Included: Guide · binoculars Remark: Pink river dolphins, monkeys and macaws at dawn. Piranha fishing & lagoon swim Meeting Point: Lodge dock Duration: 2 hrs Remark: Catch-and-release piranha fishing, then a swim in the black-water lagoon."
+        },
+        {
+          "timeOfDay": "Accommodation",
+          "type": "accommodation",
+          "title": "Cuyabeno River Lodge",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "dinner",
+          "title": "Rainforest night walk + dinner",
+          "detail": "Rainforest lodge deep in the Cuyabeno Wildlife Reserve."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-16.webp",
+          "alt": "Cuyabeno — day 6"
+        },
+        {
+          "src": "/images/travel-program/image-27.webp",
+          "alt": "Cuyabeno — day 6"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "19 Jul, 2026",
+      "title": "Siona Community & Kayak Creeks",
+      "location": "Cuyabeno",
+      "description": "Today you go deeper into Amazon life. Visit a Siona Indigenous community to learn about cassava bread and medicinal plants, kayak the flooded creeks at your own pace, and close the day watching the sun set over Laguna Grande.",
+      "timeline": [
+        {
+          "icon": "Transfer",
+          "text": "Siona community visit at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Cassava bread & medicinal plants at 10:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Lunch with the community at 13:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Kayak the flooded creeks at 16:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Sunset on Laguna Grande at 17:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Lodge dining hut · river fish"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Optional caiman night canoe at 20:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Cuyabeno River Lodge — Amazon"
+        }
+      ],
+      "note": {
+        "text": "Mornings are best for wildlife — get on the water early before the heat sends the animals into the shade.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "excursion",
+          "title": "Siona community visit",
+          "detail": "Meeting Point: Lodge dock Duration: Half day Included: Guide · yuca-bread workshop Remark: Traditional Siona life and cassava-bread making. Kayak the flooded creeks Meeting Point: Lodge dock Duration: 2 hrs Included: Kayak · life vest Remark: Paddle narrow igarapés through flooded forest."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "accommodation",
+          "title": "Cuyabeno River Lodge",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "dinner",
+          "title": "Sunset on Laguna Grande",
+          "detail": "Rainforest lodge deep in the Cuyabeno Wildlife Reserve."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-18.webp",
+          "alt": "Cuyabeno — day 7"
+        },
+        {
+          "src": "/images/travel-program/image-28.webp",
+          "alt": "Cuyabeno — day 7"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "date": "20 Jul, 2026",
+      "title": "Back to Quito",
+      "location": "Quito",
+      "description": "Leave the rainforest behind: canoe back down to Coca, then fly to Quito. The afternoon is free to rest, repack and stroll La Floresta before the Andean leg begins. Tonight you're back at Casa Aliso.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Motor-canoe Cuyabeno → Coca at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Hotel Casa Aliso · La Floresta check-in at 17:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Optional dinner in La Floresta at 19:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Free afternoon to rest & repack",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Back at Casa Aliso for the night at 22:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Zazu · contemporary Ecuadorian"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Pickup back to hotel at 22:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Casa Aliso · La Floresta — Quito"
+        }
+      ],
+      "note": {
+        "text": "After three days near sea level in the Amazon, ease back into Quito's 2,850 m — hydrate and take tonight slow.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "transfer",
+          "title": "Amazon → Coca → Quito",
+          "detail": "Pickup Time: 06:30 Meeting Point: Lodge dock Drop-Off: Quito (Casa Aliso) Included: Canoe · flight Coca–Quito Remark: Canoe upriver, then flight back to the highlands."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "excursion",
+          "title": "Free afternoon in Quito",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Casa Aliso · La Floresta",
+          "detail": "Boutique guesthouse in Quito's bohemian La Floresta."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-4.webp",
+          "alt": "Quito — day 8"
+        },
+        {
+          "src": "/images/travel-program/image-2.webp",
+          "alt": "Quito — day 8"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "date": "21 Jul, 2026",
+      "title": "Into the Páramo of Cotopaxi",
+      "location": "Cotopaxi",
+      "description": "Drive south from Quito into Cotopaxi National Park, the perfect snow-capped cone filling the windscreen. Check in at Tambopaxi Mountain Lodge on the high páramo and walk to Limpiopungo Lake among wild horses and llamas.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Pickup at Casa Aliso at 09:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Drive Quito → Cotopaxi NP at 09:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Tambopaxi Mountain Lodge check-in at 12:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Limpiopungo Lake & llamas walk at 15:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Hearty Andean dinner at the lodge at 19:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Fireside lounge with volcano views at 21:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Tambopaxi Lodge · set dinner"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Stargazing on the páramo at 21:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Tambopaxi Mountain Lodge — Cotopaxi"
+        }
+      ],
+      "note": {
+        "text": "Tambopaxi sits near 3,720 m and nights are freezing — pack thermal layers; the lodge has no central heating.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "transfer",
+          "title": "Quito → Cotopaxi National Park",
+          "detail": "Pickup Time: 08:00 Meeting Point: Hotel lobby Drop-Off: Tambopaxi Lodge Included: Park entrance · naturalist guide Remark: 2 hr drive into the high páramo."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "excursion",
+          "title": "Limpiopungo Lake & llamas walk",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Tambopaxi Mountain Lodge",
+          "detail": "High-altitude mountain lodge in Cotopaxi National Park."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-15.webp",
+          "alt": "Cotopaxi — day 9"
+        },
+        {
+          "src": "/images/travel-program/image-17.webp",
+          "alt": "Cotopaxi — day 9"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "date": "22 Jul, 2026",
+      "title": "Cotopaxi Refuge & Quilotoa Trek Start",
+      "location": "Cotopaxi",
+      "description": "Today's big challenge: hike from the Cotopaxi car park up to the José Rivas refuge at 4,864 m — the highest point of your trip. In the afternoon descend west into the Quilotoa Loop to the tiny village of Isinliví and the cosy Llullu Llama Lodge.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Pickup at Tambopaxi Lodge at 08:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Drive to the Cotopaxi car park at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Hike to the José Rivas refuge (4,864 m) at 10:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Drive Cotopaxi → Isinliví at 13:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Llullu Llama Lodge check-in at 17:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Half-board dinner at the lodge at 19:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Llullu Llama · home-cooked dinner"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Cosy up by the wood stove at 21:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Llullu Llama Lodge — Isinliví"
+        }
+      ],
+      "note": {
+        "text": "The refuge hike tops out at 4,864 m — your hardest altitude day. Go slow, layer up and turn back if soroche hits.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "excursion",
+          "title": "Cotopaxi Refuge hike (4,864 m)",
+          "detail": "Meeting Point: 4,500 m parking lot Duration: 2-3 hrs · steep ash Included: Guide · trekking poles · snack Remark: Hike 350 m up to the José Rivas refuge."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "transfer",
+          "title": "Cotopaxi → Isinliví",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Llullu Llama Lodge · Isinliví",
+          "detail": "Llullu Llama is a cosy, family-run mountain lodge in the village of Isinliví on the Quilotoa Loop. Warm wooden rooms, a crackling fireplace, home-cooked dinners and sweeping Andean views make it the perfect rest stop after a day on the trails."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-10.webp",
+          "alt": "Cotopaxi — day 10"
+        },
+        {
+          "src": "/images/travel-program/image-14.webp",
+          "alt": "Cotopaxi — day 10"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "date": "23 Jul, 2026",
+      "title": "Isinliví – Chugchilán Andean Trek",
+      "location": "Quilotoa Loop",
+      "description": "A classic Quilotoa Loop day: a scenic 5–6 hour guided trek from Isinliví to Chugchilán along the dramatic Toachi canyon, past tiny Andean hamlets. Your bags go ahead by truck; you arrive at the Cloud Forest Hostal in time for tea.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Breakfast at Llullu Llama at 07:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Trek start with a local guide at 08:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Trekking the Toachi canyon all morning",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Box lunch at a canyon lookout at 12:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Arrive Cloud Forest Hostal at 16:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Communal dinner at the hostal at 19:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Cloud Forest Hostal · family dinner"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Relax by the fireplace at 21:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Cloud Forest Hostal — Chugchilán"
+        }
+      ],
+      "note": {
+        "text": "The trail has steep canyon sections — bring trekking poles and broken-in boots; a mule can carry your daypack.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "excursion",
+          "title": "Isinliví → Chugchilán trek",
+          "detail": "Meeting Point: Llullu Llama Lodge Duration: 12 km · 5-6 hrs · moderate Included: Trail map · packed lunch Remark: Andean canyons, villages and cloud-forest descents. Toachi canyon village stop Meeting Point: Itualó canyon Remark: Cross the Toachi river canyon and visit a small Andean hamlet."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "excursion",
+          "title": "Toachi canyon village stop",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Cloud Forest Hostal · Chugchilán",
+          "detail": "Family-run hostal in Chugchilán on the Quilotoa Loop."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-40.webp",
+          "alt": "Quilotoa Loop — day 11"
+        },
+        {
+          "src": "/images/travel-program/image-9.webp",
+          "alt": "Quilotoa Loop — day 11"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "date": "24 Jul, 2026",
+      "title": "Quilotoa Crater & Tigua Art",
+      "location": "Quilotoa",
+      "description": "A short transfer brings you to the rim of the Quilotoa crater — a breathtaking emerald lake in a collapsed volcano. Walk a stretch of the rim or hike down to the water (a steep 45-min climb back), then settle in at Hostería Alpaca Quilotoa.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Pickup at Cloud Forest Hostal at 08:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Drive Chugchilán → Quilotoa at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Quilotoa crater rim walk at 10:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Optional hike down to the lake at 13:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Hostería Alpaca Quilotoa check-in at 17:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Warm up with crater views at 19:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Hostería Alpaca · Andean dinner"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Early night before the descent at 21:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Hostería Alpaca Quilotoa"
+        }
+      ],
+      "note": {
+        "text": "The Quilotoa rim sits at 3,914 m and the climb back from the lake is brutal — go slow and carry water.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "transfer",
+          "title": "Chugchilán → Quilotoa crater",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "excursion",
+          "title": "Quilotoa crater rim walk",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Hostería Alpaca Quilotoa",
+          "detail": "Andean hostería steps from the Quilotoa crater rim."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-23.webp",
+          "alt": "Quilotoa — day 12"
+        },
+        {
+          "src": "/images/travel-program/image-41.webp",
+          "alt": "Quilotoa — day 12"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "date": "25 Jul, 2026",
+      "title": "Ruta de las Cascadas by Bike",
+      "location": "Baños",
+      "description": "Descend from the highlands to Baños de Agua Santa (1,800 m), Ecuador's adventure capital, below the active Tungurahua volcano. Cycle the famous Ruta de las Cascadas past a string of waterfalls, then unwind in the thermal-spa setting of Luna Runtun.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Breakfast at Hostería Alpaca at 07:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Drive Quilotoa → Baños at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Bike the Ruta de las Cascadas at 11:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Manto de la Novia cable car at 12:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Pailón del Diablo waterfall at 15:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Check in at Luna Runtun at 17:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Luna Runtun · spa dinner with valley views"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Soak in the thermal pools at 20:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Luna Runtun · Adventure Spa — Baños"
+        }
+      ],
+      "note": {
+        "text": "After a week of high-altitude nights, Baños at 1,800 m feels easy — enjoy the warmth and the thermal baths.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "transfer",
+          "title": "Quilotoa → Baños de Agua Santa",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "excursion",
+          "title": "Ruta de las Cascadas by bike",
+          "detail": "Meeting Point: Baños bike rental Duration: 18 km · 7 waterfalls Included: Bike · Manto de la Novia cable car Remark: Pedal the waterfall route along the Pastaza gorge."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Luna Runtun · Adventure Spa",
+          "detail": "Luna Runtun · Adventure Spa sits on a cliff high above Baños, with panoramic views of the town and the Tungurahua volcano. Soak in thermal pools at the valley's edge, enjoy spa treatments and unwind in elegant Andean-style rooms after days of adventure."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-13.webp",
+          "alt": "Baños — day 13"
+        },
+        {
+          "src": "/images/travel-program/image-34.webp",
+          "alt": "Baños — day 13"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "date": "26 Jul, 2026",
+      "title": "Andean Travel Day to Guamote",
+      "location": "Guamote",
+      "description": "Leave Baños and head south through the central highlands to Guamote, a genuine Andean market town largely untouched by tourism. Check in at Inti Sisa, a guesthouse run by a community foundation, and wander the streets among locals in traditional dress.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Pickup at Luna Runtun at 09:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Scenic drive Baños → Guamote at 09:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Arrive in Guamote at 13:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Inti Sisa Guesthouse check-in at 15:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Guamote market-town walk at 17:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Home-style dinner at Inti Sisa at 19:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Inti Sisa · community kitchen dinner"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Quiet evening in the guesthouse at 21:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Inti Sisa Guesthouse — Guamote"
+        }
+      ],
+      "note": {
+        "text": "Guamote's big Indigenous market is on Thursdays — if your dates match, it's one of the most authentic in Ecuador.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "transfer",
+          "title": "Baños → Guamote",
+          "detail": "Pickup Time: 09:00 Meeting Point: Hotel lobby Drop-Off: Inti Sisa Guesthouse, Guamote Remark: Scenic Andean drive past Riobamba with Chimborazo views."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "excursion",
+          "title": "Guamote market-town walk",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Inti Sisa Guesthouse · Guamote",
+          "detail": "Inti Sisa is a community guesthouse and social art project in the Andean market town of Guamote, and every stay funds a local education foundation. Wake up to one of Ecuador's most authentic indigenous markets, share a home-cooked dinner with your hosts and explore highland culture up close."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-42.webp",
+          "alt": "Guamote — day 14"
+        },
+        {
+          "src": "/images/travel-program/image-6.webp",
+          "alt": "Guamote — day 14"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "date": "27 Jul, 2026",
+      "title": "Inti Sisa Community Immersion",
+      "location": "Guamote",
+      "description": "A day of genuine community immersion with Inti Sisa's local guides. Visit the foundation's school and projects, join a textile workshop with Andean weavers, and share a farewell dinner — your last night in the highlands before Cuenca.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Breakfast at Inti Sisa at 07:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Community immersion morning at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Inti Sisa foundation & school visit at 10:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Andean weaving & textile workshop at 11:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Visit a weaver's family home at 14:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Back at Inti Sisa at 17:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Inti Sisa · farewell dinner"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Quiet last night in Guamote at 21:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Inti Sisa Guesthouse — Guamote"
+        }
+      ],
+      "note": {
+        "text": "The highland sun is deceptively strong here — wear SPF, a hat and sunglasses even when the air feels cool.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "excursion",
+          "title": "Community immersion morning",
+          "detail": "Meeting Point: Inti Sisa Duration: Half day Included: English-speaking guide Remark: School visit, weaving demo and a home-cooked lunch with a local family. Andean market & textile workshop Meeting Point: Guamote plaza Duration: 2 hrs Remark: Thursday indigenous market; learn backstrap-loom weaving."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "accommodation",
+          "title": "Inti Sisa Guesthouse · Guamote",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "dinner",
+          "title": "Farewell dinner at Inti Sisa",
+          "detail": "Community guesthouse and art project in Andean Guamote."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-21.webp",
+          "alt": "Guamote — day 15"
+        },
+        {
+          "src": "/images/travel-program/image-31.webp",
+          "alt": "Guamote — day 15"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "date": "28 Jul, 2026",
+      "title": "Ingapirca Ruins → Cuenca",
+      "location": "Cuenca",
+      "description": "Drive south to Cuenca, stopping at Ingapirca — Ecuador's largest and best-preserved Inca complex, with its elliptical Temple of the Sun. Continue to colonial Cuenca and check in at the elegant Mansión Alcázar, set in a restored garden mansion.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Pickup at Inti Sisa at 09:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Drive Guamote → Ingapirca at 09:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Ingapirca Inca ruins tour at 11:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Drive on to Cuenca at 14:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Mansión Alcázar check-in at 17:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Dinner in Cuenca's old town at 20:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Tiestos Café · Cuencano classics"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Evening stroll along the Tomebamba at 21:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Mansión Alcázar Boutique — Cuenca"
+        }
+      ],
+      "note": {
+        "text": "Cuenca sits at a gentle 2,560 m and its old town is flat and walkable — a relaxing change after the high Andes.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "excursion",
+          "title": "Ingapirca Inca ruins",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "transfer",
+          "title": "Ingapirca → Cuenca",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Mansión Alcázar Boutique Hotel",
+          "detail": "Mansión Alcázar is a restored 19th-century mansion turned boutique hotel in the heart of Cuenca's UNESCO historic centre. Period antiques, a lush garden, fine dining and refined service make it one of the city's most charming places to stay."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-37.webp",
+          "alt": "Cuenca — day 16"
+        },
+        {
+          "src": "/images/travel-program/image-38.webp",
+          "alt": "Cuenca — day 16"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "date": "29 Jul, 2026",
+      "title": "Cuenca Colonial Old Town",
+      "location": "Cuenca",
+      "description": "A full day to enjoy Cuenca, Ecuador's prettiest colonial city. Stroll the UNESCO old town — Parque Calderón, the blue-domed New Cathedral and the flower market — then tour the Homero Ortega factory to see how genuine 'Panama' hats are actually woven here in Ecuador.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Breakfast at Mansión Alcázar at 08:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Cuenca old town walking tour at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Parque Calderón & Nueva Catedral at 09:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Flower market & Plaza San Francisco at 12:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Homero Ortega Panama hat factory at 16:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Back at Mansión Alcázar at 18:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Tiestos Café · Calle Larga"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Riverside walk along Calle Larga at 20:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Mansión Alcázar Boutique — Cuenca"
+        }
+      ],
+      "note": {
+        "text": "A real 'Panama' hat is woven in Ecuador, not Panama — Cuenca is the best place to buy one at the source.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "excursion",
+          "title": "Cuenca Old Town walking tour",
+          "detail": "Meeting Point: Hotel lobby Duration: 4 hrs · walking Included: Bilingual guide Remark: UNESCO city of four rivers — Catedral Nueva and Plaza Calderón. Panama hat factory · Homero Ortega Meeting Point: Homero Ortega Included: Guided visit Remark: See artisans weave toquilla straw."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "accommodation",
+          "title": "Mansión Alcázar Boutique Hotel",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "dinner",
+          "title": "Tiestos Café · Calle Larga",
+          "detail": "Heritage boutique hotel in Cuenca's historic centre."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-36.webp",
+          "alt": "Cuenca — day 17"
+        },
+        {
+          "src": "/images/travel-program/image-35.webp",
+          "alt": "Cuenca — day 17"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "date": "30 Jul, 2026",
+      "title": "From the Andes to the Pacific",
+      "location": "Guayaquil",
+      "description": "Cross the wild Cajas páramo and descend to the steamy Pacific coast at Guayaquil — after a week in the mountains the tropical heat is a shock! Check in at the design-forward Hotel del Parque in Samborondón, then explore the riverfront Malecón 2000 and colourful Las Peñas.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Pickup at Mansión Alcázar at 08:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Drive Cuenca → Guayaquil via Cajas at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Malecón 2000 riverfront walk at 15:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Las Peñas & Santa Ana hill at 17:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Seafood dinner on the Malecón at 19:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Back at Hotel del Parque at 22:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Hotel del Parque · gourmet dinner"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Riverside nightcap on the Malecón at 21:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Hotel del Parque · Samborondón — Guayaquil"
+        }
+      ],
+      "note": {
+        "text": "Guayaquil is hot and humid (30°C+) — switch to light cotton, and you can finally forget about altitude.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "transfer",
+          "title": "Cuenca → Guayaquil (Cajas crossing)",
+          "detail": "Pickup Time: 08:30 Meeting Point: Hotel lobby Drop-Off: Hotel del Parque, Guayaquil Included: Private vehicle · driver Remark: 4 hr descent through Cajas National Park to the coast."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "excursion",
+          "title": "Malecón 2000 & Las Peñas",
+          "detail": "Boutique hotel in the bohemian La Floresta neighborhood."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Hotel del Parque · Samborondón",
+          "detail": "Luxury hotel in a restored 19th-century building, Guayaquil."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-29.webp",
+          "alt": "Guayaquil — day 18"
+        },
+        {
+          "src": "/images/travel-program/image-22.webp",
+          "alt": "Guayaquil — day 18"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "date": "31 Jul, 2026",
+      "title": "Isla de la Plata: Galápagos of the Poor",
+      "location": "Puerto López",
+      "description": "Drive up the coast from Guayaquil to the laid-back fishing town of Puerto López, gateway to Machalilla National Park. Settle in at the garden-set Hostería Mandála, then boat out to Isla de la Plata — the 'poor man's Galápagos' — for blue-footed boobies and, in season, humpback whales.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Pickup at Hotel del Parque at 08:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Drive Guayaquil → Puerto López at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Isla de la Plata boat & hike at 11:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Box lunch on the boat at 13:30",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Snorkeling off the island at 15:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Back at Hostería Mandála at 18:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Hostería Mandála · garden restaurant"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Sunset on Puerto López beach at 18:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Hostería Mandála — Puerto López"
+        }
+      ],
+      "note": {
+        "text": "The crossing to Isla de la Plata can be choppy — take motion-sickness pills 30 min before, and bring sunscreen and a windbreaker.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "transfer",
+          "title": "Guayaquil → Puerto López",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "excursion",
+          "title": "Isla de la Plata day trip",
+          "detail": "Meeting Point: Puerto López pier Duration: Full day · boat Included: Guide · snorkel gear · lunch Remark: Blue-footed boobies and snorkeling — the 'Galápagos of the Poor'."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "accommodation",
+          "title": "Hostería Mandála · Puerto López",
+          "detail": "Beachfront cabañas by the ocean in Puerto López."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-5.webp",
+          "alt": "Puerto López — day 19"
+        },
+        {
+          "src": "/images/travel-program/image-26.webp",
+          "alt": "Puerto López — day 19"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "date": "1 Aug, 2026",
+      "title": "Pacific Coast Free Day",
+      "location": "Puerto López",
+      "description": "A relaxed day on the coast. Spend the morning at Los Frailes, one of Ecuador's most beautiful unspoilt beaches inside Machalilla National Park. The afternoon is free — between June and September you can join a boat to watch humpback whales breaching offshore.",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Breakfast at Hostería Mandála at 08:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Los Frailes beach morning at 09:00"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Whale-watching boat (seasonal) at 11:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Lunch on the Malecón at 13:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Free afternoon · hammock & beach at 16:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Last sunset at Puerto López at 18:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Hostería Mandála · seafood dinner"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Beach bonfire & drinks at 20:30"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Overnight at Hostería Mandála — Puerto López"
+        }
+      ],
+      "note": {
+        "text": "Humpback-whale season runs June–September — if you're travelling then, don't miss the morning boat; it's the coast's highlight.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "excursion",
+          "title": "Los Frailes beach morning",
+          "detail": "Meeting Point: Hostería reception Duration: Half day Remark: One of Ecuador's most beautiful protected beaches, in Machalilla. Free afternoon · whale watching (seasonal) Meeting Point: Puerto López pier Remark: Optional humpback whale watching (Jun–Sep), or relax on the beach."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "accommodation",
+          "title": "Hostería Mandála · Puerto López",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "dinner",
+          "title": "Seafood dinner on the malecón",
+          "detail": "Beachfront cabañas by the ocean in Puerto López."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-39.webp",
+          "alt": "Puerto López — day 20"
+        },
+        {
+          "src": "/images/travel-program/image-30.webp",
+          "alt": "Puerto López — day 20"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "date": "2 Aug, 2026",
+      "title": "Buen viaje! — Departure Day",
+      "location": "Guayaquil",
+      "description": "Your Ecuadorian adventure comes to an end. After breakfast, transfer down the coast to Guayaquil's José Joaquín de Olmedo Airport (GYE) for your international flight home — ELA Ecuador assists you all the way to check-in. ¡Buen viaje!",
+      "timeline": [
+        {
+          "icon": "Arrival",
+          "text": "Pickup at Hostería Mandála at 08:00"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Drive Puerto López → Guayaquil (GYE) at 08:30"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Airport check-in at Guayaquil (GYE) at 12:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Board your international flight at 14:00",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Departure — safe travels home!",
+          "note": "Ticket included"
+        },
+        {
+          "icon": "Arrival",
+          "text": "End of our services — ¡Buen viaje!"
+        },
+        {
+          "icon": "Hotel",
+          "text": "Our suggestion for dinner at 20:00",
+          "note": "Guayaquil airport lounge · coffee"
+        },
+        {
+          "icon": "Arrival",
+          "text": "Final pickup 4 h before your flight"
+        },
+        {
+          "icon": "Transfer",
+          "text": "Private transfer Puerto López → Guayaquil Airport (GYE)"
+        }
+      ],
+      "note": {
+        "text": "Be at the airport at least 3 hrs before an international flight — keep your passport handy and pack no fresh food in your bags.",
+        "tone": "warning"
+      },
+      "servicesIncluded": [
+        {
+          "timeOfDay": "Morning",
+          "type": "transfer",
+          "title": "Puerto López → Guayaquil Airport",
+          "detail": "You are expected to arrive at approximately 13:00 hrs. Standard check-in is around 14:00 hrs; an early check-in may be available upon arrival, subject to availability."
+        },
+        {
+          "timeOfDay": "Afternoon",
+          "type": "excursion",
+          "title": "Departure assistance",
+          "detail": "Meeting Point: Guayaquil Airport Remark: Check-in assistance; arrive 3 hrs before your international flight. End of services Remark: Guide farewell and emergency contact card. Safe travels — ¡buen viaje!"
+        },
+        {
+          "timeOfDay": "Evening",
+          "type": "excursion",
+          "title": "End of services",
+          "detail": "Eco-lodge set in a 420-ha private cloud-forest reserve."
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/travel-program/image-8.webp",
+          "alt": "Guayaquil — day 21"
+        },
+        {
+          "src": "/images/travel-program/image-32.webp",
+          "alt": "Guayaquil — day 21"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "explainer": "On highlighted days, check detailed weather info like temperature and rain chance, to plan your trip better.",
+    "days": [
+      {
+        "day": 13,
+        "month": 6,
+        "year": 2026,
+        "condition": "Partly Cloudy",
+        "temp": "14°",
+        "high": "17°",
+        "low": "4°",
+        "cloud": "20%",
+        "wind": "6 Km/h",
+        "sunrise": "05:45",
+        "sunset": "18:10",
+        "drop": "5%"
+      },
+      {
+        "day": 14,
+        "month": 6,
+        "year": 2026,
+        "condition": "Sunny",
+        "temp": "17°",
+        "high": "20°",
+        "low": "5°",
+        "cloud": "27%",
+        "wind": "8 Km/h",
+        "sunrise": "06:50",
+        "sunset": "19:17",
+        "drop": "16%"
+      },
+      {
+        "day": 15,
+        "month": 6,
+        "year": 2026,
+        "condition": "Snowy",
+        "temp": "20°",
+        "high": "23°",
+        "low": "6°",
+        "cloud": "34%",
+        "wind": "10 Km/h",
+        "sunrise": "05:55",
+        "sunset": "18:24",
+        "drop": "27%"
+      },
+      {
+        "day": 16,
+        "month": 6,
+        "year": 2026,
+        "condition": "Rainy",
+        "temp": "23°",
+        "high": "26°",
+        "low": "7°",
+        "cloud": "41%",
+        "wind": "12 Km/h",
+        "sunrise": "06:45",
+        "sunset": "19:31",
+        "drop": "38%"
+      },
+      {
+        "day": 17,
+        "month": 6,
+        "year": 2026,
+        "condition": "Rain Thunder",
+        "temp": "14°",
+        "high": "17°",
+        "low": "8°",
+        "cloud": "48%",
+        "wind": "14 Km/h",
+        "sunrise": "05:50",
+        "sunset": "18:38",
+        "drop": "49%"
+      },
+      {
+        "day": 18,
+        "month": 6,
+        "year": 2026,
+        "condition": "Snowy",
+        "temp": "12°",
+        "high": "16°",
+        "low": "3°",
+        "cloud": "62%",
+        "wind": "12 Km/h",
+        "sunrise": "06:12",
+        "sunset": "18:24",
+        "drop": "62%"
+      },
+      {
+        "day": 19,
+        "month": 6,
+        "year": 2026,
+        "condition": "Sunny",
+        "temp": "20°",
+        "high": "23°",
+        "low": "4°",
+        "cloud": "62%",
+        "wind": "18 Km/h",
+        "sunrise": "05:45",
+        "sunset": "18:12",
+        "drop": "71%"
+      },
+      {
+        "day": 20,
+        "month": 6,
+        "year": 2026,
+        "condition": "Snowy",
+        "temp": "23°",
+        "high": "26°",
+        "low": "5°",
+        "cloud": "69%",
+        "wind": "6 Km/h",
+        "sunrise": "06:50",
+        "sunset": "19:19",
+        "drop": "12%"
+      },
+      {
+        "day": 21,
+        "month": 6,
+        "year": 2026,
+        "condition": "Rainy",
+        "temp": "14°",
+        "high": "17°",
+        "low": "6°",
+        "cloud": "76%",
+        "wind": "8 Km/h",
+        "sunrise": "05:55",
+        "sunset": "18:26",
+        "drop": "23%"
+      },
+      {
+        "day": 22,
+        "month": 6,
+        "year": 2026,
+        "condition": "Rain Thunder",
+        "temp": "17°",
+        "high": "20°",
+        "low": "7°",
+        "cloud": "83%",
+        "wind": "10 Km/h",
+        "sunrise": "06:45",
+        "sunset": "19:33",
+        "drop": "34%"
+      },
+      {
+        "day": 23,
+        "month": 6,
+        "year": 2026,
+        "condition": "Partly Cloudy",
+        "temp": "20°",
+        "high": "23°",
+        "low": "8°",
+        "cloud": "20%",
+        "wind": "12 Km/h",
+        "sunrise": "05:50",
+        "sunset": "18:40",
+        "drop": "45%"
+      },
+      {
+        "day": 24,
+        "month": 6,
+        "year": 2026,
+        "condition": "Sunny",
+        "temp": "23°",
+        "high": "26°",
+        "low": "9°",
+        "cloud": "27%",
+        "wind": "14 Km/h",
+        "sunrise": "06:55",
+        "sunset": "19:47",
+        "drop": "56%"
+      },
+      {
+        "day": 25,
+        "month": 6,
+        "year": 2026,
+        "condition": "Snowy",
+        "temp": "14°",
+        "high": "17°",
+        "low": "4°",
+        "cloud": "34%",
+        "wind": "16 Km/h",
+        "sunrise": "05:45",
+        "sunset": "18:14",
+        "drop": "67%"
+      },
+      {
+        "day": 26,
+        "month": 6,
+        "year": 2026,
+        "condition": "Rainy",
+        "temp": "17°",
+        "high": "20°",
+        "low": "5°",
+        "cloud": "41%",
+        "wind": "18 Km/h",
+        "sunrise": "06:50",
+        "sunset": "19:21",
+        "drop": "8%"
+      },
+      {
+        "day": 27,
+        "month": 6,
+        "year": 2026,
+        "condition": "Rain Thunder",
+        "temp": "20°",
+        "high": "23°",
+        "low": "6°",
+        "cloud": "48%",
+        "wind": "6 Km/h",
+        "sunrise": "05:55",
+        "sunset": "18:28",
+        "drop": "19%"
+      },
+      {
+        "day": 28,
+        "month": 6,
+        "year": 2026,
+        "condition": "Partly Cloudy",
+        "temp": "23°",
+        "high": "26°",
+        "low": "7°",
+        "cloud": "55%",
+        "wind": "8 Km/h",
+        "sunrise": "06:45",
+        "sunset": "19:35",
+        "drop": "30%"
+      },
+      {
+        "day": 29,
+        "month": 6,
+        "year": 2026,
+        "condition": "Sunny",
+        "temp": "14°",
+        "high": "17°",
+        "low": "8°",
+        "cloud": "62%",
+        "wind": "10 Km/h",
+        "sunrise": "05:50",
+        "sunset": "18:42",
+        "drop": "41%"
+      },
+      {
+        "day": 30,
+        "month": 6,
+        "year": 2026,
+        "condition": "Snowy",
+        "temp": "17°",
+        "high": "20°",
+        "low": "9°",
+        "cloud": "69%",
+        "wind": "12 Km/h",
+        "sunrise": "06:55",
+        "sunset": "19:49",
+        "drop": "52%"
+      },
+      {
+        "day": 31,
+        "month": 6,
+        "year": 2026,
+        "condition": "Rainy",
+        "temp": "20°",
+        "high": "23°",
+        "low": "4°",
+        "cloud": "76%",
+        "wind": "14 Km/h",
+        "sunrise": "05:45",
+        "sunset": "18:16",
+        "drop": "63%"
+      },
+      {
+        "day": 1,
+        "month": 7,
+        "year": 2026,
+        "condition": "Rain Thunder",
+        "temp": "23°",
+        "high": "26°",
+        "low": "5°",
+        "cloud": "83%",
+        "wind": "16 Km/h",
+        "sunrise": "06:50",
+        "sunset": "19:23",
+        "drop": "74%"
+      },
+      {
+        "day": 2,
+        "month": 7,
+        "year": 2026,
+        "condition": "Partly Cloudy",
+        "temp": "14°",
+        "high": "17°",
+        "low": "6°",
+        "cloud": "20%",
+        "wind": "18 Km/h",
+        "sunrise": "05:55",
+        "sunset": "18:30",
+        "drop": "15%"
+      }
+    ]
+  },
+  "packageInfo": {
+    "inclusions": [
+      "20 nights stay across 9 Ecuadorian lodges & hotels with breakfast",
+      "Quito Hop-On Hop-Off Bus Tour (24 hours) and ticket",
+      "Isla de la Plata Full-Day Snorkeling Tour and ticket",
+      "Cotopaxi National Park Day Tour and entrance",
+      "Quilotoa Crater Lake Access and entrance",
+      "Cuenca Old Town Walking Tour and entrance",
+      "Airport transfer from Quito UIO International Airport to Sisakuna Lodge in Mindo",
+      "Daily Breakfast"
+    ],
+    "exclusions": [
+      "Expenses of a personal nature",
+      "Meals not mentioned in the itinerary or inclusions"
+    ]
+  },
+  "guide": {
+    "name": "Andrea Vargas",
+    "role": "LEAD GUIDE",
+    "languages": "English-speaking · Quito-based · ELA Ecuador",
+    "whatsapp": "+593 99 887 6543",
+    "email": "andrea@itereo.ec",
+    "emergencyLine": "+1 (555) 123-4567 (USA) · +44 20 7946 0958 (UK). For medical, safety or urgent issues only.",
+    "usefulNumbers": [
+      {
+        "icon": "phone",
+        "label": "Police (emergencies)",
+        "value": "911"
+      },
+      {
+        "icon": "phone",
+        "label": "Ambulance",
+        "value": "911"
+      },
+      {
+        "icon": "verify",
+        "label": "Tourist Police (Quito)",
+        "value": "1800-887766"
+      },
+      {
+        "icon": "wallet",
+        "label": "Currency",
+        "value": "USD (US Dollar)"
+      },
+      {
+        "icon": "wallet",
+        "label": "Exchange Rate",
+        "value": "1 USD = 1.00 USD"
+      },
+      {
+        "icon": "wallet",
+        "label": "Tipping (guide)",
+        "value": "$10-15 USD/Day"
+      },
+      {
+        "icon": "plug",
+        "label": "Electrical plug",
+        "value": "Type A/B (120 V)"
+      }
+    ],
+    "avatar": {
+      "src": "/images/travel-program/guide-andrea.webp",
+      "alt": "Andrea Vargas"
+    }
+  },
+  "hotels": [
+    {
+      "name": "Séptimo Paraíso Lodge",
+      "daysLabel": "Day 1 & 2",
+      "dateLabel": "13 & 14 Jul",
+      "roomType": "1 Superior Double · 2 Nights",
+      "location": "Vía a Mindo Km 14, Mindo, Pichincha, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/hotel-septimo.webp",
+        "alt": "Séptimo Paraíso Lodge"
+      },
+      "booked": false,
+      "checkIn": "13 Jul 2026 · 14:00",
+      "checkOut": "15 Jul 2026 · 12:00",
+      "description": "Séptimo Paraíso Lodge sits in a 420-hectare private cloud-forest reserve in Mindo, surrounded by waterfalls and nature trails. Your Superior Double room (2 nights) offers garden and forest views.",
+      "gallery": [
+        {
+          "src": "/images/travel-program/hotel-septimo-1.webp",
+          "alt": "Pool"
+        },
+        {
+          "src": "/images/travel-program/hotel-septimo-2.webp",
+          "alt": "Room"
+        },
+        {
+          "src": "/images/travel-program/hotel-septimo-3.webp",
+          "alt": "Dining"
+        },
+        {
+          "src": "/images/travel-program/hotel-septimo-4.webp",
+          "alt": "Lounge"
+        },
+        {
+          "src": "/images/travel-program/septimo-pool.jpg",
+          "alt": "Pool"
+        }
+      ],
+      "amenities": [
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Breakfast (Buffet)"
+        },
+        {
+          "icon": "pet",
+          "label": "Pet",
+          "value": "Not allowed"
+        },
+        {
+          "icon": "driving",
+          "label": "Transfer",
+          "value": "Included"
+        },
+        {
+          "icon": "wifi",
+          "label": "Wifi",
+          "value": "Free"
+        },
+        {
+          "icon": "disabled",
+          "label": "Accessibility",
+          "value": "Wheelchair accessible"
+        },
+        {
+          "icon": "hanger",
+          "label": "Laundry",
+          "value": "Included"
+        },
+        {
+          "icon": "hotel-service",
+          "label": "Hotel-Service",
+          "value": "Wheelchair accessible"
+        }
+      ]
+    },
+    {
+      "name": "Casa Aliso · La Floresta",
+      "daysLabel": "Day 3, 4 & 8 (Return)",
+      "dateLabel": "15, 16 & 20 Jul",
+      "roomType": "1 Standard Double · 3 Nights",
+      "location": "La Floresta, Quito, Pichincha, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/hotel-casaaliso.webp",
+        "alt": "Casa Aliso · La Floresta"
+      },
+      "booked": false,
+      "amenities": [
+        {
+          "icon": "driving",
+          "label": "Transfers",
+          "value": "Included"
+        },
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Included"
+        },
+        {
+          "icon": "people",
+          "label": "Guide",
+          "value": "Private"
+        }
+      ]
+    },
+    {
+      "name": "Cuyabeno River Lodge",
+      "daysLabel": "Day 5, 6 & 7",
+      "dateLabel": "17, 18 & 19 Jul",
+      "roomType": "1 Cabin Double · 3 Nights",
+      "location": "Cuyabeno Wildlife Reserve, Sucumbíos, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/hotel-cuyabeno.webp",
+        "alt": "Cuyabeno River Lodge"
+      },
+      "booked": false,
+      "amenities": [
+        {
+          "icon": "driving",
+          "label": "Transfers",
+          "value": "Included"
+        },
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Included"
+        },
+        {
+          "icon": "people",
+          "label": "Guide",
+          "value": "Private"
+        }
+      ]
+    },
+    {
+      "name": "Tambopaxi Mountain Lodge",
+      "daysLabel": "Day 9",
+      "dateLabel": "21 Jul",
+      "roomType": "1 Double · 1 Night",
+      "location": "Cotopaxi National Park, Cotopaxi, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/hotel-tambopaxi.webp",
+        "alt": "Tambopaxi Mountain Lodge"
+      },
+      "booked": false,
+      "amenities": [
+        {
+          "icon": "driving",
+          "label": "Transfers",
+          "value": "Included"
+        },
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Included"
+        },
+        {
+          "icon": "people",
+          "label": "Guide",
+          "value": "Private"
+        }
+      ]
+    },
+    {
+      "name": "Llullu Llama Lodge",
+      "daysLabel": "Day 10",
+      "dateLabel": "22 Jul",
+      "roomType": "1 Double · 1 Night",
+      "location": "Isinliví, Cotopaxi, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/image-28.webp",
+        "alt": "Llullu Llama Lodge"
+      },
+      "booked": false,
+      "amenities": [
+        {
+          "icon": "driving",
+          "label": "Transfers",
+          "value": "Included"
+        },
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Included"
+        },
+        {
+          "icon": "people",
+          "label": "Guide",
+          "value": "Private"
+        }
+      ]
+    },
+    {
+      "name": "Cloud Forest Hostal",
+      "daysLabel": "Day 11",
+      "dateLabel": "23 Jul",
+      "roomType": "1 Double · 1 Night",
+      "location": "Chugchilán, Cotopaxi, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/image.webp",
+        "alt": "Cloud Forest Hostal"
+      },
+      "booked": false,
+      "amenities": [
+        {
+          "icon": "driving",
+          "label": "Transfers",
+          "value": "Included"
+        },
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Included"
+        },
+        {
+          "icon": "people",
+          "label": "Guide",
+          "value": "Private"
+        }
+      ]
+    },
+    {
+      "name": "Hostería Alpaca Quilotoa",
+      "daysLabel": "Day 12",
+      "dateLabel": "24 Jul",
+      "roomType": "1 Double · 1 Night",
+      "location": "Quilotoa, Cotopaxi, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/image-9.webp",
+        "alt": "Hostería Alpaca Quilotoa"
+      },
+      "booked": false,
+      "amenities": [
+        {
+          "icon": "driving",
+          "label": "Transfers",
+          "value": "Included"
+        },
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Included"
+        },
+        {
+          "icon": "people",
+          "label": "Guide",
+          "value": "Private"
+        }
+      ]
+    },
+    {
+      "name": "Luna Runtun · Adventure Spa",
+      "daysLabel": "Day 13",
+      "dateLabel": "25 Jul",
+      "roomType": "1 Double · 1 Night",
+      "location": "Baños de Agua Santa, Tungurahua, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/image-25.webp",
+        "alt": "Luna Runtun · Adventure Spa"
+      },
+      "booked": false,
+      "amenities": [
+        {
+          "icon": "driving",
+          "label": "Transfers",
+          "value": "Included"
+        },
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Included"
+        },
+        {
+          "icon": "people",
+          "label": "Guide",
+          "value": "Private"
+        }
+      ]
+    },
+    {
+      "name": "Inti Sisa Guesthouse",
+      "daysLabel": "Day 14 & 15",
+      "dateLabel": "26 & 27 Jul",
+      "roomType": "1 Double · 2 Nights",
+      "location": "Vargas Torres, Guamote, Chimborazo, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/image-34.webp",
+        "alt": "Inti Sisa Guesthouse"
+      },
+      "booked": false,
+      "checkIn": "26 Jul 2026 · 15:30",
+      "checkOut": "28 Jul 2026 · 12:00",
+      "description": "Inti Sisa Guesthouse is a community guesthouse and social art project in the Andean market town of Guamote. Every stay funds a local education foundation, and you sleep in a simple, handcrafted Double room (2 nights).",
+      "amenities": [
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Breakfast + dinner"
+        },
+        {
+          "icon": "pet",
+          "label": "Pet",
+          "value": "Not allowed"
+        },
+        {
+          "icon": "driving",
+          "label": "Transfer",
+          "value": "Included"
+        },
+        {
+          "icon": "wifi",
+          "label": "Wifi",
+          "value": "Free"
+        },
+        {
+          "icon": "disabled",
+          "label": "Accessibility",
+          "value": "Wheelchair accessible"
+        },
+        {
+          "icon": "hanger",
+          "label": "Laundry",
+          "value": "Included"
+        },
+        {
+          "icon": "hotel-service",
+          "label": "Hotel-Service",
+          "value": "Wheelchair accessible"
+        }
+      ]
+    },
+    {
+      "name": "Mansión Alcázar Boutique",
+      "daysLabel": "Day 16 & 17",
+      "dateLabel": "28 & 29 Jul",
+      "roomType": "1 Double · 2 Nights",
+      "location": "Bolívar 12-55, Cuenca, Azuay, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/image-8.webp",
+        "alt": "Mansión Alcázar Boutique"
+      },
+      "booked": false,
+      "amenities": [
+        {
+          "icon": "driving",
+          "label": "Transfers",
+          "value": "Included"
+        },
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Included"
+        },
+        {
+          "icon": "people",
+          "label": "Guide",
+          "value": "Private"
+        }
+      ]
+    },
+    {
+      "name": "Hotel del Parque",
+      "daysLabel": "Day 18",
+      "dateLabel": "30 Jul",
+      "roomType": "1 Double · 1 Night",
+      "location": "Samborondón, Guayaquil, Guayas, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/image-33.webp",
+        "alt": "Hotel del Parque"
+      },
+      "booked": false,
+      "amenities": [
+        {
+          "icon": "driving",
+          "label": "Transfers",
+          "value": "Included"
+        },
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Included"
+        },
+        {
+          "icon": "people",
+          "label": "Guide",
+          "value": "Private"
+        }
+      ]
+    },
+    {
+      "name": "Hostería Mandála",
+      "daysLabel": "Day 19 & 20",
+      "dateLabel": "31 Jul & 1 Aug",
+      "roomType": "1 Double · 2 Nights",
+      "location": "Malecón Julio Izurieta, Puerto López, Manabí, Ecuador",
+      "thumbnail": {
+        "src": "/images/travel-program/image-26.webp",
+        "alt": "Hostería Mandála"
+      },
+      "booked": false,
+      "amenities": [
+        {
+          "icon": "driving",
+          "label": "Transfers",
+          "value": "Included"
+        },
+        {
+          "icon": "bowl-hot",
+          "label": "Meals",
+          "value": "Included"
+        },
+        {
+          "icon": "people",
+          "label": "Guide",
+          "value": "Private"
+        }
+      ]
+    }
+  ],
+  "map": {
+    "image": {
+      "src": "/images/travel-program/map-mindo.webp",
+      "alt": "Route map around Mindo"
+    },
+    "center": [-78.7776, -0.0519],
+    "zoom": 12.5,
+    "places": [
+      {
+        "name": "Mindo",
+        "sublabel": "Pichincha, Ecuador",
+        "coords": [-78.7776, -0.0519]
+      }
+    ]
+  },
+  "share": {
+    "trip": {
+      "title": "From Cloud Forest to Coast",
+      "subtitle": "13 Jul → 02 Aug, 2026 · 21 D & 20 N",
+      "image": {
+        "src": "/images/travel-program/hero.webp",
+        "alt": "From Cloud Forest to Coast"
+      }
+    },
+    "copyLink": "itereo.app/t/from-cloud-forest-to-coast",
+    "options": [
+      {
+        "channel": "copy",
+        "title": "Copy link",
+        "subtitle": "Anyone with the link can view this itinerary.",
+        "action": "Copy"
+      },
+      {
+        "channel": "whatsapp",
+        "title": "WhatsApp",
+        "subtitle": "Send the link by WhatsApp.",
+        "action": "Share"
+      },
+      {
+        "channel": "pdf",
+        "title": "Download PDF",
+        "subtitle": "Save a printable copy of your itinerary.",
+        "action": "Download"
+      }
+    ],
+    "footnote": "Sharing is secure. Only people with the link can see it."
+  },
+  "practicalTips": {
+    "eyebrow": "BEFORE YOU GO",
+    "title": "Practical Tips & Recommendations",
+    "initialVisible": 2,
+    "categories": [
+      {
+        "emoji": "🎒",
+        "label": "WHAT TO PACK",
+        "items": [
+          "Layered clothing (cold páramo + hot coast)",
+          "Waterproof jacket (Andes weather changes fast)",
+          "Comfortable hiking shoes (Cotopaxi, ruins)",
+          "Sun hat, sunglasses & SPF 50+ sunscreen",
+          "Daypack (5 kg limit for inter-island flights)",
+          "Reusable water bottle (Quito tap is potable)",
+          "Copies of passport + booking voucher"
+        ]
+      },
+      {
+        "emoji": "🏥",
+        "label": "HEALTH & ALTITUDE",
+        "items": [
+          "Quito is at 2,850 m — altitude sickness is common",
+          "Drink 3 L water daily; avoid alcohol first 48 h",
+          "Coca tea (mate de coca) helps — free at most hotels",
+          "Diamox (acetazolamide) — consult doctor before",
+          "Travel insurance must cover medical evacuation",
+          "Pharmacies (Fybeca, Sana Sana) all over Quito",
+          "Hospital Metropolitano: +593 2 226 1520"
+        ]
+      },
+      {
+        "emoji": "💵",
+        "label": "MONEY & PAYMENTS",
+        "items": [
+          "Ecuador uses USD (US Dollar) since 2000",
+          "Bring small bills — change is scarce outside cities",
+          "ATMs: Banco Pichincha, Produbanco, Pacífico",
+          "Cards accepted at hotels & mid-range restaurants",
+          "Local markets (Otavalo, Mercado San Francisco): cash only",
+          "Tipping in cash (USD) is appreciated"
+        ]
+      },
+      {
+        "emoji": "📶",
+        "label": "CONNECTIVITY & APPS",
+        "items": [
+          "SIM cards at Mariscal Sucre Airport — Claro or Movistar",
+          "Hotel WiFi reliable in Quito & Galápagos",
+          "WhatsApp is universal in Ecuador — use it!",
+          "Download: Google Translate (Spanish + offline)",
+          "Download: Maps.me or Google Maps offline",
+          "Uber & Cabify work well in Quito",
+          "InDrive for cheaper rides outside the capital"
+        ]
+      },
+      {
+        "emoji": "🍽️",
+        "label": "FOOD & DRINKS",
+        "items": [
+          "Must try: ceviche (coast), locro de papa (Andes)",
+          "Best chicharrón: Mercado Iñaquito, Quito",
+          "Drinks: canelazo (hot), naranjilla juice, Pilsener beer",
+          "Tap water in Quito is potable — bottled in coast",
+          "Vegetarian options widely available",
+          "Altitude reduces appetite — eat small, often",
+          "Street food: safe when guided by your guía"
+        ]
+      },
+      {
+        "emoji": "✈️",
+        "label": "TRAVEL LOGISTICS",
+        "items": [
+          "Arrive Quito at least 1 day before trip start",
+          "Galápagos flights: book window seats (right side)",
+          "Galápagos: max 23 kg checked + 8 kg carry-on",
+          "US/EU citizens — visa-free up to 90 days",
+          "Yellow fever vaccine if coming from endemic areas",
+          "Time zone: ECT (UTC -5) Quito · GALT (UTC -6) Galápagos",
+          "Voltage: 110-120 V — bring adapter if from EU"
+        ]
+      }
+    ]
+  },
+  "availableDates": [
+    {
+      "label": "Mon, Sep 14",
+      "time": "9:00 AM - 11:00 AM",
+      "note": "Book for a private group",
+      "highlighted": true
+    },
+    {
+      "label": "Mon, Oct 12",
+      "time": "11:00 AM - 1:00 PM",
+      "note": "Book for a private group"
+    },
+    {
+      "label": "Mon, Nov 9",
+      "time": "2:00 PM - 4:00 PM",
+      "note": "Book for a private group"
+    }
+  ],
+  "bestOf": [
+    {
+      "title": "Cuyabeno Amazon Lodge Tour",
+      "subtitle": "Amazon",
+      "image": {
+        "src": "/images/travel-program/best-cuyabeno.webp",
+        "alt": "Cuyabeno Amazon"
+      }
+    },
+    {
+      "title": "Pailón Del Diablo Waterfall",
+      "subtitle": "Baños",
+      "image": {
+        "src": "/images/travel-program/best-pailon.webp",
+        "alt": "Pailón del Diablo waterfall"
+      }
+    },
+    {
+      "title": "City Attractions",
+      "subtitle": "Quito & Cuenca",
+      "image": {
+        "src": "/images/travel-program/best-city.webp",
+        "alt": "Colonial city attractions"
+      }
+    }
+  ]
+}
